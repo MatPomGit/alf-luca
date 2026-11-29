@@ -1112,3 +1112,7 @@ git config core.hooksPath scripts/git-hooks
 
 Hook `pre-commit` uruchamia `python tools/bump_patch_versions.py`, który zwiększa
 patch SemVer o `+1` w pakietach `packages/luca-*` i synchronizuje pliki `VERSION`.
+
+## Licencja
+
+Kod własny: [Apache-2.0](LICENSE). Dane, nagrania, obrazy, kalibracje i materiały zewnętrzne nie są objęte tym nadaniem licencji. Zob. [NOTICE](NOTICE).
